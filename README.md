@@ -78,6 +78,16 @@ Routing for every question: universal core first, then the country pack's legal-
 | United Arab Emirates | 1.0.0 | [`packs/uae/v1.0.0/`](packs/uae/v1.0.0/pack.md) |
 | South Africa | 1.0.0 | [`packs/south-africa/v1.0.0/`](packs/south-africa/v1.0.0/pack.md) |
 | Brazil | 1.0.0 | [`packs/brazil/v1.0.0/`](packs/brazil/v1.0.0/pack.md) |
+| Japan | 1.0.0 | [`packs/japan/v1.0.0/`](packs/japan/v1.0.0/pack.md) |
+| South Korea | 1.0.0 | [`packs/south-korea/v1.0.0/`](packs/south-korea/v1.0.0/pack.md) |
+| China | 1.0.0 | [`packs/china/v1.0.0/`](packs/china/v1.0.0/pack.md) |
+| Mexico | 1.0.0 | [`packs/mexico/v1.0.0/`](packs/mexico/v1.0.0/pack.md) |
+| Netherlands | 1.0.0 | [`packs/netherlands/v1.0.0/`](packs/netherlands/v1.0.0/pack.md) |
+| Sweden | 1.0.0 | [`packs/sweden/v1.0.0/`](packs/sweden/v1.0.0/pack.md) |
+| Switzerland | 1.0.0 | [`packs/switzerland/v1.0.0/`](packs/switzerland/v1.0.0/pack.md) |
+| New Zealand | 1.0.0 | [`packs/new-zealand/v1.0.0/`](packs/new-zealand/v1.0.0/pack.md) |
+| Ireland | 1.0.0 | [`packs/ireland/v1.0.0/`](packs/ireland/v1.0.0/pack.md) |
+| Spain | 1.0.0 | [`packs/spain/v1.0.0/`](packs/spain/v1.0.0/pack.md) |
 
 See the end-to-end flowchart in [`docs/flowchart.md`](docs/flowchart.md).
 

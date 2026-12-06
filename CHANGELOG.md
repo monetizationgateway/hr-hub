@@ -3,6 +3,21 @@
 All notable changes to the HR Hub template are recorded here. Versions are
 tracked per component in the `VERSION` file.
 
+## 6 December 2026 (Asia/Calcutta) — ten country packs
+
+### Country packs
+
+- `japan 1.0.0` — Labour Standards Act (article 39 annual leave; article 65 maternity) and the Child Care and Family Care Leave Act.
+- `south-korea 1.0.0` — Labor Standards Act (article 60 leave) and the Equal Employment Opportunity and Work-Family Balance Assistance Act.
+- `china 1.0.0` — Labour Law, Labour Contract Law, Regulations on Paid Annual Leave, Social Insurance Law, and the housing provident fund.
+- `mexico 1.0.0` — Ley Federal del Trabajo: vacation, prima vacacional, aguinaldo and PTU.
+- `netherlands 1.0.0` — Arbeidstijdenwet, statutory leave in the Civil Code, WML holiday allowance, and Wet arbeid en zorg.
+- `sweden 1.0.0` — Annual Leave Act, Parental Leave Act, parental benefit under the Social Insurance Code, and kollektivavtal as the practical extra layer.
+- `switzerland 1.0.0` — Code of Obligations article 329a vacation, Labour Act, and income-compensation maternity and other-parent leave.
+- `new-zealand 1.0.0` — Holidays Act 2003 and Parental Leave and Employment Protection Act 1987; Employment Leave Act 2026 flagged as a future replacement.
+- `ireland 1.0.0` — Organisation of Working Time Act 1997 and the family-leave Acts (maternity, paternity, parental and parent's leave).
+- `spain 1.0.0` — Estatuto de los Trabajadores article 38 vacation and permiso por nacimiento y cuidado del menor, including the 2026 extension (marked verify).
+
 ## 1.0.0 — 6 December 2026 (Asia/Calcutta)
 
 ### Core `1.0.0`
